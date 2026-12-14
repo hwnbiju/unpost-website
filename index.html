@@ -7,7 +7,7 @@
 
 <title>unpost ♡ a little digital cleanup</title>
 
-<meta name="description" content="a quick way to clear tiktok reposts without the endless scrolling!">
+<meta name="description" content="">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -166,6 +166,74 @@ h2 {
   font-size: 15px;
 }
 
+/* screenshot showcase */
+
+#showcase {
+  max-width: 1100px;
+}
+
+.showcase-intro {
+  max-width: 550px;
+  margin: -15px auto 30px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.showcase-card {
+  background: white;
+  border-radius: 25px;
+  padding: 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.showcase-card h3 {
+  font-family: 'Hachi Maru Pop', cursive;
+  font-weight: 400;
+  font-size: 18px;
+  margin: 5px 0 15px;
+}
+
+.showcase-card img {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  border-radius: 18px;
+}
+
+.showcase-image {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.showcase-card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 18px 0 5px;
+}
+
+.showcase-note {
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 20px;
+}
+
+/* pricing */
+
 .price-card {
   max-width: 410px;
   margin: auto;
@@ -205,6 +273,8 @@ h2 {
   font-weight: 800;
 }
 
+/* frequently asked questions */
+
 .faq {
   max-width: 680px;
   margin: auto;
@@ -226,6 +296,8 @@ details p {
   font-size: 15px;
   color: var(--muted);
 }
+
+/* footer */
 
 footer {
   text-align: center;
@@ -256,6 +328,16 @@ footer .button {
   justify-content: center;
   flex-wrap: wrap;
   gap: 10px;
+}
+
+/* mobile layout */
+
+@media (max-width: 800px) {
+  .showcase-grid {
+    grid-template-columns: 1fr;
+    max-width: 390px;
+    margin: auto;
+  }
 }
 
 @media (max-width: 600px) {
@@ -305,6 +387,7 @@ footer .button {
 
     <div class="nav-links">
       <a href="#features">features</a>
+      <a href="#showcase">preview</a>
       <a href="#pricing">pricing</a>
       <a href="#faq">faq</a>
     </div>
@@ -316,9 +399,7 @@ footer .button {
   <div class="hero">
 
     <h1>
-      clear tiktok reposts<br>
-      without the<br>
-      endless scrolling!
+      quick repost clearing.
     </h1>
 
     <p>
@@ -400,6 +481,83 @@ footer .button {
       </div>
 
     </div>
+  </section>
+
+  <section id="showcase">
+
+    <h2>see unpost in action ♡</h2>
+
+    <p class="showcase-intro">
+      a little peek at what your digital cleanup
+      could look like.
+    </p>
+
+    <div class="showcase-grid">
+
+      <div class="showcase-card">
+
+        <h3>ready for a reset ♡</h3>
+
+        <div class="showcase-image">
+          <img
+            src="unpost-ready.png"
+            alt="unpost cleanup panel showing removal counters, custom cleanup settings and start button"
+            loading="lazy">
+        </div>
+
+        <p>
+          choose how many reposts you want
+          to remove, or clean up all reachable
+          reposts at once.
+        </p>
+
+      </div>
+
+      <div class="showcase-card">
+
+        <h3>watch the progress ♡</h3>
+
+        <div class="showcase-image">
+          <img
+            src="unpost-running.png"
+            alt="unpost actively removing reposts with a progress bar, timer, pause and stop controls"
+            loading="lazy">
+        </div>
+
+        <p>
+          watch your reposts disappear,
+          track your progress and pause
+          or stop whenever you need.
+        </p>
+
+      </div>
+
+      <div class="showcase-card">
+
+        <h3>unlock your fresh start ♡</h3>
+
+        <div class="showcase-image">
+          <img
+            src="unpost-payment.png"
+            alt="unpost payment panel offering lifetime access for 3.99 US dollars on one TikTok account"
+            loading="lazy">
+        </div>
+
+        <p>
+          one little payment for lifetime
+          access on one tiktok account.
+          no monthly subscriptions.
+        </p>
+
+      </div>
+
+    </div>
+
+    <p class="showcase-note">
+      actual screenshots from unpost testing.
+      cleanup speed and results may vary.
+    </p>
+
   </section>
 
   <section id="pricing">
