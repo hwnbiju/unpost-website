@@ -1,0 +1,472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>unpost ♡ a little digital cleanup</title>
+
+<meta name="description" content="Clear your old TikTok reposts without the endless scrolling.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #ffd3d9;
+  --green: #dcebd6;
+  --green-text: #47633e;
+  --text: #654b52;
+  --muted: #94767e;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--pink);
+  color: var(--text);
+  font-family: 'Nunito', sans-serif;
+  line-height: 1.7;
+}
+
+nav {
+  max-width: 1050px;
+  margin: auto;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-family: 'Hachi Maru Pop', cursive;
+  font-size: 28px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.hero {
+  max-width: 750px;
+  margin: 75px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-family: 'Hachi Maru Pop', cursive;
+  font-size: clamp(34px, 6vw, 58px);
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 20px 0;
+}
+
+.hero p {
+  max-width: 490px;
+  margin: 20px auto;
+  font-size: 18px;
+}
+
+.tag {
+  display: inline-block;
+  background: white;
+  border-radius: 30px;
+  padding: 7px 20px;
+  font-size: 13px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--green);
+  color: var(--green-text);
+  border-radius: 15px;
+  padding: 15px 30px;
+  font-weight: 800;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+section {
+  max-width: 950px;
+  margin: 65px auto;
+  padding: 20px;
+}
+
+h2 {
+  font-family: 'Hachi Maru Pop', cursive;
+  font-weight: 400;
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 35px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  border-radius: 25px;
+  padding: 30px;
+  text-align: center;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.heart {
+  font-size: 28px;
+  color: #e49ba9;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.price-card {
+  max-width: 410px;
+  margin: auto;
+  background: white;
+  border-radius: 30px;
+  padding: 35px;
+  text-align: center;
+}
+
+.price {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.price-features {
+  text-align: left;
+  max-width: 310px;
+  margin: 25px auto;
+}
+
+.price-features p {
+  margin: 12px 0;
+}
+
+.coming-soon {
+  background: var(--green);
+  color: var(--green-text);
+  border-radius: 15px;
+  padding: 15px;
+  font-weight: 800;
+}
+
+.faq {
+  max-width: 680px;
+  margin: auto;
+}
+
+details {
+  background: white;
+  border-radius: 18px;
+  padding: 18px 22px;
+  margin-bottom: 12px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+details p {
+  font-size: 15px;
+  color: var(--muted);
+}
+
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+footer a {
+  color: var(--text);
+  margin: 0 8px;
+}
+
+@media (max-width: 600px) {
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    margin: 35px auto;
+  }
+
+  section {
+    margin: 35px auto;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a class="logo" href="#">unpost ♡</a>
+
+  <div class="nav-links">
+    <a href="#features">features</a>
+    <a href="#pricing">pricing</a>
+    <a href="#faq">faq</a>
+  </div>
+</nav>
+
+<main>
+
+  <div class="hero">
+    <span class="tag">♡ a little digital cleanup ♡</span>
+
+    <h1>less scrolling,<br>more fresh starts.</h1>
+
+    <p>
+      clear your old tiktok reposts without
+      the endless scrolling. a little reset
+      for your digital space.
+    </p>
+
+    <a class="button" href="#pricing">
+      meet unpost ♡
+    </a>
+
+    <p class="subtitle">
+      coming soon to google chrome
+    </p>
+  </div>
+
+  <section id="features">
+
+    <h2>made for a fresh start ♡</h2>
+
+    <div class="features">
+
+      <div class="card">
+        <div class="heart">♡</div>
+        <h3>easy cleanup</h3>
+        <p>
+          remove your old reposts without
+          manually going through every single one.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="heart">♡</div>
+        <h3>you're in control</h3>
+        <p>
+          choose how many reposts to remove,
+          or clean up all reachable reposts.
+          pause or stop whenever you want.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="heart">♡</div>
+        <h3>one little payment</h3>
+        <p>
+          no monthly subscriptions.
+          just one payment for lifetime access
+          on one tiktok account.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="heart">♡</div>
+        <h3>watch your progress</h3>
+        <p>
+          keep track of your session,
+          total removals and cleanup time.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="heart">♡</div>
+        <h3>no extra login</h3>
+        <p>
+          use your existing tiktok session
+          in chrome without giving unpost
+          your tiktok password.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="heart">♡</div>
+        <h3>cute and simple</h3>
+        <p>
+          a soft pink, movable and minimizable
+          panel that fits right into your
+          tiktok experience.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="pricing">
+
+    <h2>a little investment in a fresh start</h2>
+
+    <div class="price-card">
+
+      <span class="tag">lifetime access ♡</span>
+
+      <div class="price">$3.99</div>
+
+      <div class="subtitle">
+        usd · one payment · applicable taxes extra
+      </div>
+
+      <div class="price-features">
+        <p>♡ unlimited removals on one tiktok account</p>
+        <p>♡ custom or all-reachable cleanup</p>
+        <p>♡ pause, resume and stop controls</p>
+        <p>♡ lifetime removal counter</p>
+        <p>♡ automatic license restoration</p>
+        <p>♡ no recurring subscription fees</p>
+      </div>
+
+      <div class="coming-soon">
+        coming soon ♡
+      </div>
+
+      <p class="subtitle">
+        purchases are not available yet
+      </p>
+
+    </div>
+
+  </section>
+
+  <section id="faq">
+
+    <h2>little questions ♡</h2>
+
+    <div class="faq">
+
+      <details>
+        <summary>what is unpost?</summary>
+        <p>
+          unpost is a chrome extension designed
+          to help you remove your own tiktok
+          reposts through your browser.
+        </p>
+      </details>
+
+      <details>
+        <summary>is this a subscription?</summary>
+        <p>
+          no. the planned price is $3.99 usd
+          for lifetime access on one tiktok account,
+          with no recurring subscription fees.
+        </p>
+      </details>
+
+      <details>
+        <summary>can i use it on multiple accounts?</summary>
+        <p>
+          each purchase is intended for one tiktok
+          account. additional accounts require
+          separate purchases.
+        </p>
+      </details>
+
+      <details>
+        <summary>do you need my tiktok password?</summary>
+        <p>
+          no. unpost uses your existing browser
+          session and your detected account identifier
+          to check your license.
+        </p>
+      </details>
+
+      <details>
+        <summary>can i undo removed reposts?</summary>
+        <p>
+          unpost does not offer an undo feature.
+          please make sure you want to remove
+          your reposts before starting a cleanup.
+        </p>
+      </details>
+
+      <details>
+        <summary>will every repost be removed?</summary>
+        <p>
+          unpost works with reposts accessible
+          through tiktok's desktop website.
+          availability, platform limits and website
+          changes may affect cleanup.
+        </p>
+      </details>
+
+      <details>
+        <summary>is unpost affiliated with tiktok?</summary>
+        <p>
+          no. unpost is an independent browser
+          extension and is not affiliated with,
+          endorsed by or sponsored by tiktok.
+        </p>
+      </details>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <p class="logo">unpost ♡</p>
+
+  <p>a little digital cleanup.</p>
+
+  <p>
+    independent and not affiliated with tiktok.
+  </p>
+
+  <p>
+    © 2026 unpost
+  </p>
+
+</footer>
+
+</body>
+</html>
