@@ -7,7 +7,7 @@
 
 <title>unpost ♡ a little digital cleanup</title>
 
-<meta name="description" content="">
+<meta name="description" content="a quick way to clear tiktok reposts without the endless scrolling!">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +19,7 @@
   --green: #dcebd6;
   --green-text: #47633e;
   --text: #654b52;
-  --muted: #94767e;
+  --muted: #795e66;
   --white: #ffffff;
 }
 
@@ -39,10 +39,15 @@ body {
   line-height: 1.7;
 }
 
+header {
+  width: 100%;
+  background: var(--white);
+}
+
 nav {
-  max-width: 1050px;
+  max-width: 1200px;
   margin: auto;
-  padding: 25px;
+  padding: 18px 25px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -70,24 +75,28 @@ nav {
   font-weight: 700;
 }
 
+.nav-links a:hover {
+  opacity: 0.7;
+}
+
 .hero {
-  max-width: 750px;
-  margin: 75px auto;
+  max-width: 950px;
+  margin: 25px auto 45px;
   padding: 20px;
   text-align: center;
 }
 
 .hero h1 {
   font-family: 'Hachi Maru Pop', cursive;
-  font-size: clamp(34px, 6vw, 58px);
+  font-size: clamp(28px, 5.5vw, 58px);
   font-weight: 400;
-  line-height: 1.5;
-  margin: 20px 0;
+  line-height: 1.45;
+  margin: 10px 0 20px;
 }
 
 .hero p {
-  max-width: 490px;
-  margin: 20px auto;
+  max-width: 550px;
+  margin: 15px auto;
   font-size: 18px;
 }
 
@@ -108,6 +117,11 @@ nav {
   font-weight: 800;
   text-decoration: none;
   margin-top: 15px;
+  transition: opacity 0.2s;
+}
+
+.button:hover {
+  opacity: 0.8;
 }
 
 section {
@@ -167,7 +181,8 @@ h2 {
   margin: 10px 0;
 }
 
-.subtitle {
+.subtitle,
+.hero .subtitle {
   color: var(--muted);
   font-size: 13px;
 }
@@ -224,17 +239,59 @@ footer a {
   margin: 0 8px;
 }
 
+footer .button {
+  color: var(--green-text);
+}
+
+.support {
+  margin-bottom: 45px;
+}
+
+.support h2 {
+  margin-bottom: 15px;
+}
+
+.policy-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 @media (max-width: 600px) {
   nav {
+    justify-content: center;
+    padding: 15px 20px;
+  }
+
+  .nav-links {
     justify-content: center;
   }
 
   .hero {
-    margin: 35px auto;
+    margin: 15px auto 30px;
+    padding: 15px 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(26px, 7vw, 38px);
+    line-height: 1.5;
+  }
+
+  .hero p {
+    font-size: 16px;
   }
 
   section {
     margin: 35px auto;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .price-card {
+    padding: 25px;
   }
 }
 </style>
@@ -242,22 +299,27 @@ footer a {
 
 <body>
 
-<nav>
-  <a class="logo" href="#">unpost ♡</a>
+<header>
+  <nav>
+    <a class="logo" href="#">unpost ♡</a>
 
-  <div class="nav-links">
-    <a href="#features">features</a>
-    <a href="#pricing">pricing</a>
-    <a href="#faq">faq</a>
-  </div>
-</nav>
+    <div class="nav-links">
+      <a href="#features">features</a>
+      <a href="#pricing">pricing</a>
+      <a href="#faq">faq</a>
+    </div>
+  </nav>
+</header>
 
 <main>
 
   <div class="hero">
-    <span class="tag">♡ a little digital cleanup ♡</span>
 
-    <h1>clear tiktok reposts<br>without the endless scrolling!</h1>
+    <h1>
+      clear tiktok reposts<br>
+      without the<br>
+      endless scrolling!
+    </h1>
 
     <p>
       a little reset for your digital space.
@@ -270,6 +332,7 @@ footer a {
     <p class="subtitle">
       coming soon to google chrome
     </p>
+
   </div>
 
   <section id="features">
@@ -370,6 +433,14 @@ footer a {
         purchases are not available yet
       </p>
 
+      <p class="subtitle">
+        lifetime access refers to the operational
+        lifetime of unpost.
+        <a href="terms.html" style="color: inherit;">
+          see terms of service.
+        </a>
+      </p>
+
     </div>
 
   </section>
@@ -451,18 +522,23 @@ footer a {
 </main>
 
 <footer>
-  <h2>need a little help? ♡</h2>
 
-<p>
-  questions, payment issues or feedback?
-  we'd love to hear from you.
-</p>
+  <div class="support">
 
-<a class="button" href="mailto:support.unpost@gmail.com">
-  contact support ♡
-</a>
+    <h2>need a little help? ♡</h2>
 
-<p>support.unpost@gmail.com</p>
+    <p>
+      questions, payment issues or feedback?
+      we'd love to hear from you.
+    </p>
+
+    <a class="button" href="mailto:support.unpost@gmail.com">
+      contact support ♡
+    </a>
+
+    <p>support.unpost@gmail.com</p>
+
+  </div>
 
   <p class="logo">unpost ♡</p>
 
@@ -472,9 +548,13 @@ footer a {
     independent and not affiliated with tiktok.
   </p>
 
-  <p>
-    © 2026 unpost
-  </p>
+  <div class="policy-links">
+    <a href="privacy.html">privacy policy</a>
+    <a href="terms.html">terms of service</a>
+    <a href="refunds.html">refund policy</a>
+  </div>
+
+  <p>© 2026 unpost</p>
 
 </footer>
 
